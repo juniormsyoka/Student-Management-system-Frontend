@@ -1,0 +1,37 @@
+.studentResult-Table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.studentResult-Table th, .studentResult-Table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.studentResult-Table th {
+  background-color: #0077b6;
+  color: white;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.studentResult-Table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.studentResult-Table tr:hover {
+  background-color: #d3eafc;
+}
+
+@media screen and (max-width: 768px) {
+  .studentResult-Table {
+    font-size: 14px;
+  }
+
+  .studentResult-Table th, .studentResult-Table td {
+    padding: 8px;
+  }
+}

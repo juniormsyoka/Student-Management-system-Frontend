@@ -1,0 +1,87 @@
+.accommodation-container {
+    background-color: #121212;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .title {
+    color:aliceblue;
+    font-size: 24px;
+    margin-bottom: 20px;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .title:hover {
+    color: #f39c12;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  th, td {
+    padding: 12px;
+    border: 1px solid #444;
+    text-align: left;
+    transition: background-color 0.3s ease-in-out;
+  }
+  
+  th {
+    background-color: #333;
+  }
+  
+  tr:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  .occupied {
+    background-color: #ff4444;
+    color: white;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .occupied:hover {
+    transform: scale(1.05);
+  }
+  
+  .available {
+    background-color: #44ff44;
+    color: black;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .available:hover {
+    transform: scale(1.05);
+  }
+  
+  @media (max-width: 768px) {
+    .table-container {
+      display: block;
+      width: 100%;
+    }
+  
+    table {
+      display: block;
+      overflow-x: auto;
+    }
+  }
+  

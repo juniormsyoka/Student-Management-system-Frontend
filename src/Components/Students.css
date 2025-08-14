@@ -1,0 +1,423 @@
+/* Students.css */
+
+/* Base Styles with Theme Variables */
+:root {
+  --primary-color: #4361ee;
+  --secondary-color: #3f37c9;
+  --accent-color: #4895ef;
+  --light-color: #f8f9fa;
+  --dark-color: #212529;
+  --success-color: #4cc9f0;
+  --warning-color: #f72585;
+  --sidebar-width: 250px;
+  --transition-speed: 0.3s;
+}
+
+/* General Styles */
+body, h1, h2, h3, p, a, ul, li {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.student-contact-page {
+  /*background: var(--light-color);*/
+  background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+    url('../assets/Students.jpeg') center/cover no-repeat;
+  min-height: 100vh;
+  color: var(--dark-color);
+}
+
+/* Header - Matching Sidebar Theme */
+.student-header {
+ /* background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));*/
+ background: linear-gradient(
+  135deg,
+  rgba(67, 97, 238, 0.2),   /* var(--primary-color) with 0.2 opacity */
+  rgba(63, 55, 201, 0.8)     /* var(--secondary-color) with 0.2 opacity */
+);
+ color: white;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.student-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.student-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all var(--transition-speed);
+}
+
+.student-nav .nav-link.active,
+.student-nav .nav-link:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Hero Section - Gradient Theme */
+.student-hero {
+  background: linear-gradient(135deg, rgba(67, 97, 238, 0.1), rgba(72, 149, 239, 0.1));
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  margin: 2rem auto;
+  max-width: 1100px;
+  border: 1px solid rgba(67, 97, 238, 0.2);
+}
+
+.student-hero h1 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.student-hero p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+
+.hero-contact-btn {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.8rem 2.5rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+  box-shadow: 0 4px 6px rgba(67, 97, 238, 0.2);
+}
+
+.hero-contact-btn:hover {
+  background: var(--secondary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(67, 97, 238, 0.3);
+}
+
+/* Main Content */
+.main-content {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+/* Results Section - Card Layout */
+.results-section {
+  margin-bottom: 3rem;
+}
+
+.results-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.result-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.8rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-speed);
+}
+
+.result-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.result-card h2 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+}
+
+.primary-btn {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.8rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+  margin-bottom: 1.5rem;
+}
+
+.primary-btn:hover {
+  background: var(--secondary-color);
+  transform: translateY(-2px);
+}
+
+.muted {
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Contact Section - Split Layout */
+.contact-section {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.contact-form-container, 
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form-container h2,
+.contact-info h2 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(72, 149, 239, 0.2);
+  outline: none;
+}
+
+.contact-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.submit-btn {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+}
+
+.submit-btn:hover {
+  background: var(--secondary-color);
+  transform: translateY(-2px);
+}
+
+.contact-info p {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.contact-info svg {
+  color: var(--accent-color);
+  font-size: 1.2rem;
+}
+
+/* Resources Section */
+.resources-section {
+  background: rgba(248, 249, 250, 0.8);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(67, 97, 238, 0.1);
+}
+
+.resources-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.resources-section ul {
+  list-style: none;
+}
+
+.resources-section li {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.resources-section li::before {
+  content: "•";
+  color: var(--accent-color);
+  font-size: 1.5rem;
+  position: absolute;
+  left: 0;
+  top: -3px;
+}
+
+.resources-section a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.resources-section a:hover {
+  color: var(--secondary-color);
+  text-decoration: underline;
+}
+
+/* Social Media */
+.social-media {
+  margin-top: 2rem;
+}
+
+.social-media h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.social-media a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(67, 97, 238, 0.1);
+  color: var(--primary-color);
+  border-radius: 50%;
+  margin-right: 1rem;
+  font-size: 1.2rem;
+  transition: all var(--transition-speed);
+}
+
+.social-media a:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Footer */
+.student-footer {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+}
+
+.student-footer p {
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+/* First Student Section */
+.firstStudent-Section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+  margin: 2rem 0;
+}
+
+.FirstStudent-Info {
+  display: grid;
+  gap: 1rem;
+}
+
+.FirstStudent-Info p {
+  margin: 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.FirstStudent-ExamRecords {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .student-header {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .student-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .contact-section {
+    flex-direction: column;
+  }
+  
+  .results-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .student-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .student-hero p {
+    font-size: 1rem;
+  }
+  
+  .result-card,
+  .contact-form-container,
+  .contact-info {
+    min-width: 100%;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.results-section,
+.contact-section,
+.resources-section {
+  animation: fadeIn 0.5s ease-out;
+}

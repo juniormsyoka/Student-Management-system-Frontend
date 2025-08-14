@@ -1,0 +1,20 @@
+.firstStudent-Section{
+    display:flex;
+    flex:1;
+    justify-content: space-around;
+    margin-bottom: 3.5%;
+    margin-top: 3.5%;
+
+  }
+  .FirstStudent-Info{
+    display:grid;
+    margin:1;
+  }
+  .FirstStudent-Info.p{
+    padding:5;
+    margin:0.5px;
+  }
+  .FirstStudent-ExamRecords{
+    display:grid;
+
+  }
